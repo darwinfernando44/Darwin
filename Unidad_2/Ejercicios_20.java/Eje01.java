@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Eje1{
+public class Eje01{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

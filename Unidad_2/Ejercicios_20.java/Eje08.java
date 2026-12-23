@@ -1,6 +1,6 @@
 
 import java.util.Scanner;
-public class Eje8 {
+public class Eje08 {
 public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         final int REGISTROS_POR_GRUPO = 20;

@@ -1,6 +1,6 @@
 
 import java.util.Scanner;
-public class Eje6 {
+public class Eje06 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int op, grupos, g, r, rechazosGrupo;
